@@ -14,6 +14,10 @@ import mlflow
 import mlflow.sklearn
 import logging
 
+# DagsHub Integration - tracks experiments in the cloud
+import dagshub
+dagshub.init(repo_owner='shahzaibkhan12345', repo_name='Mlflow-Operations', mlflow=True)
+
 logging.basicConfig(level=logging.WARN)
 logger = logging.getLogger(__name__)
 
